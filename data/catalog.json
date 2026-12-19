@@ -9,7 +9,9 @@
   "duration": 171,
   "lrclibId": 251642,
   "lyricsDuration": 171,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 1,
@@ -21,7 +23,9 @@
   "duration": 175,
   "lrclibId": 245806,
   "lyricsDuration": 175,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 2,
@@ -33,7 +37,9 @@
   "duration": 202,
   "lrclibId": 257615,
   "lyricsDuration": 202,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 3,
@@ -45,7 +51,9 @@
   "duration": 224,
   "lrclibId": 248731,
   "lyricsDuration": 224,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 4,
@@ -57,7 +65,9 @@
   "duration": 266,
   "lrclibId": 253142,
   "lyricsDuration": 266,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 5,
@@ -69,7 +79,9 @@
   "duration": 155,
   "lrclibId": 253226,
   "lyricsDuration": 155,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 6,
@@ -81,7 +93,9 @@
   "duration": 186,
   "lrclibId": 2447361,
   "lyricsDuration": 186,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 7,
@@ -93,7 +107,9 @@
   "duration": 225,
   "lrclibId": 246701,
   "lyricsDuration": 225,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 8,
@@ -105,7 +121,9 @@
   "duration": 200,
   "lrclibId": 241276,
   "lyricsDuration": 200,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 9,
@@ -117,7 +135,9 @@
   "duration": 219,
   "lrclibId": 254311,
   "lyricsDuration": 219,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 10,
@@ -129,7 +149,9 @@
   "duration": 194,
   "lrclibId": 246803,
   "lyricsDuration": 194,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 11,
@@ -141,7 +163,9 @@
   "duration": 204,
   "lrclibId": 246322,
   "lyricsDuration": 204,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 12,
@@ -153,7 +177,9 @@
   "duration": 273,
   "lrclibId": 241985,
   "lyricsDuration": 273,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 13,
@@ -165,7 +191,9 @@
   "duration": 203,
   "lrclibId": 1756799,
   "lyricsDuration": 203,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 14,
@@ -177,7 +205,9 @@
   "duration": 196,
   "lrclibId": 1756588,
   "lyricsDuration": 196,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 15,
@@ -189,7 +219,9 @@
   "duration": 230,
   "lrclibId": 1757178,
   "lyricsDuration": 230,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 16,
@@ -201,7 +233,9 @@
   "duration": 178,
   "lrclibId": 254925,
   "lyricsDuration": 178,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 17,
@@ -213,7 +247,9 @@
   "duration": 208,
   "lrclibId": 240644,
   "lyricsDuration": 208,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 18,
@@ -225,7 +261,9 @@
   "duration": 224,
   "lrclibId": 240437,
   "lyricsDuration": 224,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 19,
@@ -237,7 +275,9 @@
   "duration": 228,
   "lrclibId": 27387504,
   "lyricsDuration": 228.548525,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 20,
@@ -249,7 +289,9 @@
   "duration": 247,
   "lrclibId": 253235,
   "lyricsDuration": 248,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 21,
@@ -261,7 +303,9 @@
   "duration": 217,
   "lrclibId": 249469,
   "lyricsDuration": 217,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 22,
@@ -273,7 +317,9 @@
   "duration": 218,
   "lrclibId": 247092,
   "lyricsDuration": 218,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 23,
@@ -285,7 +331,9 @@
   "duration": 222,
   "lrclibId": 250704,
   "lyricsDuration": 222,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 24,
@@ -297,7 +345,9 @@
   "duration": 208,
   "lrclibId": 245992,
   "lyricsDuration": 208,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 25,
@@ -309,7 +359,9 @@
   "duration": 216,
   "lrclibId": 256508,
   "lyricsDuration": 216,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 26,
@@ -321,7 +373,9 @@
   "duration": 225,
   "lrclibId": 257390,
   "lyricsDuration": 225,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 27,
@@ -333,7 +387,9 @@
   "duration": 214,
   "lrclibId": 247659,
   "lyricsDuration": 214,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 28,
@@ -345,7 +401,9 @@
   "duration": 198,
   "lrclibId": 11656,
   "lyricsDuration": 199,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 29,
@@ -357,7 +415,9 @@
   "duration": 206,
   "lrclibId": 1020515,
   "lyricsDuration": 206,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 30,
@@ -369,7 +429,9 @@
   "duration": 180,
   "lrclibId": 3745639,
   "lyricsDuration": 180,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 31,
@@ -381,7 +443,9 @@
   "duration": 222,
   "lrclibId": 253160,
   "lyricsDuration": 223,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 32,
@@ -393,7 +457,9 @@
   "duration": 173,
   "lrclibId": 1017791,
   "lyricsDuration": 174,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 33,
@@ -405,7 +471,9 @@
   "duration": 193,
   "lrclibId": 252733,
   "lyricsDuration": 194,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 34,
@@ -417,7 +485,9 @@
   "duration": 223,
   "lrclibId": 243389,
   "lyricsDuration": 224,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 35,
@@ -429,7 +499,9 @@
   "duration": 174,
   "lrclibId": 1017794,
   "lyricsDuration": 174,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 36,
@@ -441,7 +513,9 @@
   "duration": 190,
   "lrclibId": 257352,
   "lyricsDuration": 192,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 37,
@@ -453,7 +527,9 @@
   "duration": 210,
   "lrclibId": 987405,
   "lyricsDuration": 211,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 38,
@@ -465,7 +541,9 @@
   "duration": 183,
   "lrclibId": 255022,
   "lyricsDuration": 183,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 39,
@@ -477,7 +555,9 @@
   "duration": 195,
   "lrclibId": 243713,
   "lyricsDuration": 195,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 40,
@@ -489,7 +569,9 @@
   "duration": 178,
   "lrclibId": 252370,
   "lyricsDuration": 178,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 41,
@@ -501,7 +583,9 @@
   "duration": 225,
   "lrclibId": 250610,
   "lyricsDuration": 225,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 42,
@@ -513,7 +597,9 @@
   "duration": 182,
   "lrclibId": 251242,
   "lyricsDuration": 182,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 43,
@@ -525,7 +611,9 @@
   "duration": 210,
   "lrclibId": 12085299,
   "lyricsDuration": 210,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 44,
@@ -537,7 +625,9 @@
   "duration": 218,
   "lrclibId": 240961,
   "lyricsDuration": 218,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 45,
@@ -549,7 +639,9 @@
   "duration": 193,
   "lrclibId": 242530,
   "lyricsDuration": 193,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 46,
@@ -561,7 +653,9 @@
   "duration": 213,
   "lrclibId": 247470,
   "lyricsDuration": 213,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 47,
@@ -573,7 +667,9 @@
   "duration": 227,
   "lrclibId": 5440178,
   "lyricsDuration": 227,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 48,
@@ -585,7 +681,9 @@
   "duration": 137,
   "lrclibId": 3469084,
   "lyricsDuration": 137,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 49,
@@ -597,7 +695,9 @@
   "duration": 171,
   "lrclibId": 5219867,
   "lyricsDuration": 171,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 50,
@@ -609,7 +709,9 @@
   "duration": 163,
   "lrclibId": 2748833,
   "lyricsDuration": 163,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 51,
@@ -621,7 +723,9 @@
   "duration": 176,
   "lrclibId": 18787031,
   "lyricsDuration": 175.5,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 52,
@@ -633,7 +737,9 @@
   "duration": 148,
   "lrclibId": 2447313,
   "lyricsDuration": 148,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 53,
@@ -645,7 +751,9 @@
   "duration": 155,
   "lrclibId": 2749131,
   "lyricsDuration": 154,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 54,
@@ -657,7 +765,9 @@
   "duration": 147,
   "lrclibId": 2899568,
   "lyricsDuration": 147,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 55,
@@ -669,7 +779,9 @@
   "duration": 176,
   "lrclibId": 9105766,
   "lyricsDuration": 176,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 56,
@@ -681,7 +793,9 @@
   "duration": 77,
   "lrclibId": 24657899,
   "lyricsDuration": 76,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 57,
@@ -693,7 +807,9 @@
   "duration": 173,
   "lrclibId": 24724502,
   "lyricsDuration": 173.316259,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 58,
@@ -705,7 +821,9 @@
   "duration": 169,
   "lrclibId": 24548557,
   "lyricsDuration": 169,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 59,
@@ -717,7 +835,9 @@
   "duration": 178,
   "lrclibId": 23060753,
   "lyricsDuration": 178,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 60,
@@ -729,7 +849,9 @@
   "duration": 139,
   "lrclibId": 23430871,
   "lyricsDuration": 138,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 61,
@@ -741,7 +863,9 @@
   "duration": 180,
   "lrclibId": 35838695,
   "lyricsDuration": 180,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 62,
@@ -753,7 +877,9 @@
   "duration": 214,
   "lrclibId": 25461463,
   "lyricsDuration": 215.301224,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 63,
@@ -765,7 +891,9 @@
   "duration": 218,
   "lrclibId": 25080127,
   "lyricsDuration": 218.44,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 64,
@@ -777,7 +905,9 @@
   "duration": 214,
   "lrclibId": 9118755,
   "lyricsDuration": 214,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 65,
@@ -789,7 +919,9 @@
   "duration": 152,
   "lrclibId": 9396532,
   "lyricsDuration": 153,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 66,
@@ -801,7 +933,9 @@
   "duration": 209,
   "lrclibId": 8967987,
   "lyricsDuration": 209,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 67,
@@ -813,7 +947,9 @@
   "duration": 193,
   "lrclibId": 10716335,
   "lyricsDuration": 193,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 68,
@@ -825,7 +961,9 @@
   "duration": 189,
   "lrclibId": 10738858,
   "lyricsDuration": 189,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 69,
@@ -837,7 +975,9 @@
   "duration": 123,
   "lrclibId": 12129736,
   "lyricsDuration": 123,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 70,
@@ -849,7 +989,9 @@
   "duration": 247,
   "lrclibId": 252460,
   "lyricsDuration": 247,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 71,
@@ -861,7 +1003,9 @@
   "duration": 194,
   "lrclibId": 239282,
   "lyricsDuration": 194,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 72,
@@ -873,7 +1017,9 @@
   "duration": 246,
   "lrclibId": 241489,
   "lyricsDuration": 245,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 73,
@@ -885,7 +1031,9 @@
   "duration": 234,
   "lrclibId": 246883,
   "lyricsDuration": 234,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 74,
@@ -897,7 +1045,9 @@
   "duration": 209,
   "lrclibId": 3745541,
   "lyricsDuration": 208,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 75,
@@ -909,7 +1059,9 @@
   "duration": 226,
   "lrclibId": 251800,
   "lyricsDuration": 227,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 76,
@@ -921,7 +1073,9 @@
   "duration": 231,
   "lrclibId": 249722,
   "lyricsDuration": 231,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 77,
@@ -933,7 +1087,9 @@
   "duration": 217,
   "lrclibId": 256204,
   "lyricsDuration": 217,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 78,
@@ -945,7 +1101,9 @@
   "duration": 210,
   "lrclibId": 4107024,
   "lyricsDuration": 210,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 79,
@@ -957,7 +1115,9 @@
   "duration": 207,
   "lrclibId": 244923,
   "lyricsDuration": 207,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 80,
@@ -969,7 +1129,9 @@
   "duration": 220,
   "lrclibId": 32930286,
   "lyricsDuration": 220,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 81,
@@ -981,7 +1143,9 @@
   "duration": 157,
   "lrclibId": 33228987,
   "lyricsDuration": 158,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 82,
@@ -993,7 +1157,9 @@
   "duration": 197,
   "lrclibId": 33524903,
   "lyricsDuration": 197,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 83,
@@ -1005,7 +1171,9 @@
   "duration": 247,
   "lrclibId": 33558957,
   "lyricsDuration": 247,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 84,
@@ -1017,7 +1185,9 @@
   "duration": 163,
   "lrclibId": 33612246,
   "lyricsDuration": 162,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 85,
@@ -1029,7 +1199,9 @@
   "duration": 164,
   "lrclibId": 40519178,
   "lyricsDuration": 165,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 86,
@@ -1041,7 +1213,9 @@
   "duration": 229,
   "lrclibId": 39281125,
   "lyricsDuration": 228,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 87,
@@ -1051,9 +1225,11 @@
   "album": "Light Year",
   "year": "2026",
   "duration": 187,
-  "lrclibId": null,
-  "lyricsDuration": null,
-  "lyrics": "none"
+  "lrclibId": 42641733,
+  "lyricsDuration": 186,
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 88,
@@ -1065,7 +1241,9 @@
   "duration": 214,
   "lrclibId": 42438253,
   "lyricsDuration": 215,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 89,
@@ -1077,7 +1255,9 @@
   "duration": 263,
   "lrclibId": null,
   "lyricsDuration": null,
-  "lyrics": "instrumental"
+  "lyrics": "instrumental",
+  "primary": false,
+  "other": false
  },
  {
   "id": 90,
@@ -1089,7 +1269,9 @@
   "duration": 184,
   "lrclibId": 986332,
   "lyricsDuration": 184,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 91,
@@ -1101,7 +1283,9 @@
   "duration": 257,
   "lrclibId": 21734328,
   "lyricsDuration": 256.6406349,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 92,
@@ -1113,7 +1297,9 @@
   "duration": 148,
   "lrclibId": 12127656,
   "lyricsDuration": 148,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 93,
@@ -1125,7 +1311,9 @@
   "duration": 230,
   "lrclibId": 1754720,
   "lyricsDuration": 229,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 94,
@@ -1137,7 +1325,9 @@
   "duration": 190,
   "lrclibId": 20659331,
   "lyricsDuration": 189.890726,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 95,
@@ -1149,7 +1339,9 @@
   "duration": 155,
   "lrclibId": 2748467,
   "lyricsDuration": 155,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 96,
@@ -1161,7 +1353,9 @@
   "duration": 180,
   "lrclibId": 31879329,
   "lyricsDuration": 180,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": true,
+  "other": false
  },
  {
   "id": 97,
@@ -1173,7 +1367,9 @@
   "duration": 190,
   "lrclibId": 13681316,
   "lyricsDuration": 191,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 98,
@@ -1185,7 +1381,9 @@
   "duration": 204,
   "lrclibId": 10481042,
   "lyricsDuration": 204,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 99,
@@ -1197,7 +1395,9 @@
   "duration": 162,
   "lrclibId": 38889319,
   "lyricsDuration": 161,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
  },
  {
   "id": 100,
@@ -1209,6 +1409,64 @@
   "duration": 226,
   "lrclibId": 24445158,
   "lyricsDuration": 225,
-  "lyrics": "synced"
+  "lyrics": "synced",
+  "primary": false,
+  "other": false
+ },
+ {
+  "id": 101,
+  "title": "Cheerleader",
+  "fullTitle": "Cheerleader",
+  "artist": "OMI",
+  "album": "Me 4 U",
+  "year": "2014",
+  "duration": 175,
+  "lrclibId": 3510745,
+  "lyricsDuration": 175,
+  "lyrics": "synced",
+  "primary": true,
+  "other": true
+ },
+ {
+  "id": 102,
+  "title": "Die Young",
+  "fullTitle": "Die Young",
+  "artist": "Kesha",
+  "album": "Warrior",
+  "year": "2012",
+  "duration": 212,
+  "lrclibId": 5113489,
+  "lyricsDuration": 212,
+  "lyrics": "synced",
+  "primary": true,
+  "other": true
+ },
+ {
+  "id": 103,
+  "title": "Runaway",
+  "fullTitle": "Runaway",
+  "artist": "Kanye West",
+  "album": "My Beautiful Dark Twisted Fantasy",
+  "year": "2010",
+  "duration": 548,
+  "lrclibId": 3619570,
+  "lyricsDuration": 548,
+  "lyrics": "synced",
+  "primary": true,
+  "other": true
+ },
+ {
+  "id": 104,
+  "title": "The Climb",
+  "fullTitle": "The Climb",
+  "artist": "Miley Cyrus",
+  "album": "Hannah Montana: The Movie",
+  "year": "2009",
+  "duration": 235,
+  "lrclibId": 3002407,
+  "lyricsDuration": 235,
+  "lyrics": "synced",
+  "primary": true,
+  "other": true
  }
 ]
