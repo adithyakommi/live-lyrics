@@ -27,20 +27,25 @@ An iPhone web app that listens to the concert, works out which song is playing a
 - `app/tracker.js` turns noisy matches into a stable song + position. Two weak matches that agree on the song **and** the timeline lock it in; a single strong one locks instantly.
 - Lyrics come from [LRCLIB](https://lrclib.net) (time-synced, free). They're stored on the phone, not in this repo.
 
-## Test results (tools/test-track.mjs, real music, simulated concert)
+## Test results (tools/test-track.mjs, the 21 real setlist songs, simulated concert)
 
-Crowd noise, phone-mic distortion, big-room echo and 2% faster tempo, listening continuously:
+Crowd noise, phone-mic distortion, big-room echo and 2% faster tempo, listening continuously; 3 random starting points per song, 26 unrelated songs as decoys:
 
-| crowd vs music | locks on within 16 s | within 30 s | lyrics timing right when shown | wrong song shown |
-|---|---|---|---|---|
-| music 5 dB louder | 100% | 100% | ~90% | 0% |
-| equal loudness | 78% | 100% | ~91% | 0% |
-| crowd 5 dB louder | 25% | 67% | ~82% | 0% |
+| crowd vs music | locks on within 10 s | within 16 s | within 30 s | lyrics timing right when shown | wrong song shown |
+|---|---|---|---|---|---|
+| music 5 dB louder | 92% | 98% | 100% | ~100% | 0% |
+| equal loudness | 56% | 89% | 100% | ~100% | 0% |
+| crowd 5 dB louder | 13% | 59% | 98% | ~95% | 0% |
 
-It never locked onto a song that wasn't in its database (0 of 74 tries). These tests used Creative Commons songs, not Chainsmokers tracks, so test again once the real songs are in.
+It locked onto a song that wasn't playing once in 110 tries (unknown music mixed with crowd noise). Fingerprint density 35 peaks/s, fan-out 9 and an 8 s listening window were picked from a sweep of six settings.
+
+## Lyric timing
+
+Most of the song files are music-video versions with intros (up to 23 s), so the lyrics' own timing would run late. `tools/transcribe.py` (mlx-whisper) gets word timestamps for each file, and `tools/align-lyrics.mjs` tries every synced version of the lyrics on LRCLIB, keeps the best fit and measures the shift. The result (`tools/lyrics-timing.json`, numbers only) is merged into the database on every rebuild.
 
 ## Tools
 
 - `node tools/build-catalog.mjs tools/catalog_raw.json`: rebuild the song list and lyrics lookup
 - `node tools/index-songs.mjs songs`: build the fingerprint database
+- `venv/bin/python tools/transcribe.py songs <outDir>` then `node tools/align-lyrics.mjs <outDir>`: line lyrics up with the song files
 - `node tools/test-track.mjs <songsDir> <unknownSongsDir>`: concert simulation test

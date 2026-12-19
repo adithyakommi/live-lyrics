@@ -9,7 +9,7 @@ export const FRAME_SEC = HOP / SR;
 const BMIN = 6, BMAX = 420;    // ~65 Hz .. ~4.5 kHz
 const NB = BMAX - BMIN;
 const PEAK_DF = 10, PEAK_DT = 7;   // neighbourhood half-widths for a peak
-export const DEFAULTS = { peaksPerSec: 26, fan: 7 };   // tuned on real music: see tools/test-track.mjs
+export const DEFAULTS = { peaksPerSec: 35, fan: 9 };   // tuned on real music: see tools/test-track.mjs
 // the live side extracts more peaks than the database so noise can't crowd out the real ones
 export const QUERY = { peaksPerSec: 45, fan: 10 };
 const DT_MAX = 63, DF_MAX = 120;

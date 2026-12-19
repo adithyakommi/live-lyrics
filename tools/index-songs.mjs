@@ -14,6 +14,8 @@ const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dir = path.resolve(process.argv[2] || path.join(root, 'songs'));
 const dataDir = path.join(root, 'app/data');
 const catalog = JSON.parse(fs.readFileSync(path.join(dataDir, 'catalog.json'), 'utf8'));
+const timingFile = path.join(root, 'tools/lyrics-timing.json');
+const timing = fs.existsSync(timingFile) ? JSON.parse(fs.readFileSync(timingFile, 'utf8')) : {};
 const AUDIO = /\.(mp3|m4a|aac|wav|aiff?|flac|ogg|opus|alac|caf)$/i;
 
 const norm = s => (s || '').toLowerCase().replace(/\s*[\(\[][^)\]]*[\)\]]/g, '').replace(/[^a-z0-9#&]+/g, ' ').trim();
@@ -72,7 +74,8 @@ for (const f of files) {
   const dur = x.length / SR;
   const warn = song.lyricsDuration && Math.abs(song.lyricsDuration - dur) > 4 ? `  ⚠ length ${dur.toFixed(0)}s vs lyrics ${song.lyricsDuration}s — lyrics may be off; use the timing buttons` : '';
   if (song.id != null) used.add(song.id);
-  entries.push({ catalogId: song.id, title: song.title, artist: song.artist, duration: Math.round(dur), lrclibId: song.lrclibId ?? null });
+  const fix = timing[song.title];   // lyrics version + timing map from tools/align-lyrics.mjs
+  entries.push({ catalogId: song.id, title: song.title, artist: song.artist, duration: Math.round(dur), lrclibId: fix?.lrclibId ?? song.lrclibId ?? null, ...(fix ? { lyricsMap: fix.lyricsMap } : {}) });
   songHashes.push(h);
   console.log(`${String(entries.length).padStart(3)}  ${song.id == null ? '(extra) ' : ''}${song.title} — ${h.H.length} hashes, ${Date.now() - t0} ms${warn}`);
 }
