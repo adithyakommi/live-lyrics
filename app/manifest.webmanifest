@@ -1,0 +1,15 @@
+{
+  "name": "Live Lyrics",
+  "short_name": "Live Lyrics",
+  "description": "Real-time lyrics at a Chainsmokers show, fully offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07060b",
+  "theme_color": "#07060b",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

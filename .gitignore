@@ -1,0 +1,13 @@
+# song audio is copyrighted: never upload it
+songs/
+*.mp3
+*.m4a
+*.aac
+*.wav
+*.aif
+*.aiff
+*.flac
+*.ogg
+*.opus
+.claude/
+.DS_Store

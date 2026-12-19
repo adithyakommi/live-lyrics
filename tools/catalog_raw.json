@@ -1,0 +1,702 @@
+[
+ {
+  "title": "Riptide",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 171
+ },
+ {
+  "title": "High",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 175
+ },
+ {
+  "title": "iPad",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 202
+ },
+ {
+  "title": "Maradona",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 224
+ },
+ {
+  "title": "Solo Mission",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 266
+ },
+ {
+  "title": "Something Different",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 155
+ },
+ {
+  "title": "I Love U",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 186
+ },
+ {
+  "title": "If You're Serious",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 225
+ },
+ {
+  "title": "Channel 1",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 200
+ },
+ {
+  "title": "Testing",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 219
+ },
+ {
+  "title": "In Too Deep",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 194
+ },
+ {
+  "title": "I Hope You Change Your Mind",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 204
+ },
+ {
+  "title": "Cyanide",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 273
+ },
+ {
+  "title": "Time Bomb",
+  "artist": "The Chainsmokers",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 203
+ },
+ {
+  "title": "The Fall",
+  "artist": "The Chainsmokers & Ship Wrek",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 196
+ },
+ {
+  "title": "Why Can't You Wait",
+  "artist": "The Chainsmokers & Bob Moses",
+  "album": "So Far So Good",
+  "year": "2022",
+  "duration": 230
+ },
+ {
+  "title": "The One",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 178
+ },
+ {
+  "title": "Break Up Every Night",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 208
+ },
+ {
+  "title": "Bloodstream",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 224
+ },
+ {
+  "title": "Don't Say (feat. Emily Warren)",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 228
+ },
+ {
+  "title": "Something Just Like This",
+  "artist": "The Chainsmokers & Coldplay",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 247
+ },
+ {
+  "title": "My Type (feat. Emily Warren)",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 217
+ },
+ {
+  "title": "It Won't Kill Ya (feat. Louane)",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 218
+ },
+ {
+  "title": "Paris",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 222
+ },
+ {
+  "title": "Honest",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 208
+ },
+ {
+  "title": "Wake Up Alone (feat. Jhen\u00e9 Aiko)",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 216
+ },
+ {
+  "title": "Young",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 225
+ },
+ {
+  "title": "Last Day Alive (feat. Florida Georgia Line)",
+  "artist": "The Chainsmokers",
+  "album": "Memories...Do Not Open",
+  "year": "2017",
+  "duration": 214
+ },
+ {
+  "title": "This Feeling (feat. Kelsea Ballerini)",
+  "artist": "The Chainsmokers",
+  "album": "Sick Boy",
+  "year": "2018",
+  "duration": 198
+ },
+ {
+  "title": "Beach House",
+  "artist": "The Chainsmokers",
+  "album": "Sick Boy",
+  "year": "2018",
+  "duration": 206
+ },
+ {
+  "title": "Hope (feat. Winona Oak)",
+  "artist": "The Chainsmokers",
+  "album": "Sick Boy",
+  "year": "2018",
+  "duration": 180
+ },
+ {
+  "title": "Somebody",
+  "artist": "The Chainsmokers & Drew Love",
+  "album": "Sick Boy",
+  "year": "2018",
+  "duration": 222
+ },
+ {
+  "title": "Side Effects (feat. Emily Warren)",
+  "artist": "The Chainsmokers",
+  "album": "Sick Boy",
+  "year": "2018",
+  "duration": 173
+ },
+ {
+  "title": "Sick Boy",
+  "artist": "The Chainsmokers",
+  "album": "Sick Boy",
+  "year": "2018",
+  "duration": 193
+ },
+ {
+  "title": "Everybody Hates Me",
+  "artist": "The Chainsmokers",
+  "album": "Sick Boy",
+  "year": "2018",
+  "duration": 223
+ },
+ {
+  "title": "Siren",
+  "artist": "The Chainsmokers & Aazar",
+  "album": "Sick Boy",
+  "year": "2018",
+  "duration": 174
+ },
+ {
+  "title": "You Owe Me",
+  "artist": "The Chainsmokers",
+  "album": "Sick Boy",
+  "year": "2018",
+  "duration": 190
+ },
+ {
+  "title": "Save Yourself",
+  "artist": "The Chainsmokers & NGHTMRE",
+  "album": "Sick Boy",
+  "year": "2018",
+  "duration": 210
+ },
+ {
+  "title": "The Reaper (feat. Amy Shark)",
+  "artist": "The Chainsmokers",
+  "album": "World War Joy",
+  "year": "2019",
+  "duration": 183
+ },
+ {
+  "title": "Family",
+  "artist": "The Chainsmokers & Kygo",
+  "album": "World War Joy",
+  "year": "2019",
+  "duration": 195
+ },
+ {
+  "title": "See the Way (feat. Sabrina Claudio)",
+  "artist": "The Chainsmokers",
+  "album": "World War Joy",
+  "year": "2019",
+  "duration": 178
+ },
+ {
+  "title": "P.S. I Hope You're Happy (feat. blink-182)",
+  "artist": "The Chainsmokers",
+  "album": "World War Joy",
+  "year": "2019",
+  "duration": 225
+ },
+ {
+  "title": "Push My Luck",
+  "artist": "The Chainsmokers",
+  "album": "World War Joy",
+  "year": "2019",
+  "duration": 182
+ },
+ {
+  "title": "Takeaway (feat. Lennon Stella)",
+  "artist": "The Chainsmokers & ILLENIUM",
+  "album": "World War Joy",
+  "year": "2019",
+  "duration": 210
+ },
+ {
+  "title": "Call You Mine (feat. Bebe Rexha)",
+  "artist": "The Chainsmokers",
+  "album": "World War Joy",
+  "year": "2019",
+  "duration": 218
+ },
+ {
+  "title": "Do You Mean (feat. Ty Dolla $ign & b\u00fclow)",
+  "artist": "The Chainsmokers",
+  "album": "World War Joy",
+  "year": "2019",
+  "duration": 193
+ },
+ {
+  "title": "Kills You Slowly",
+  "artist": "The Chainsmokers",
+  "album": "World War Joy",
+  "year": "2019",
+  "duration": 213
+ },
+ {
+  "title": "Who Do You Love",
+  "artist": "The Chainsmokers & 5 Seconds of Summer",
+  "album": "World War Joy",
+  "year": "2019",
+  "duration": 227
+ },
+ {
+  "title": "Summertime Friends",
+  "artist": "The Chainsmokers",
+  "album": "Summertime Friends",
+  "year": "2023",
+  "duration": 137
+ },
+ {
+  "title": "Think Of Us",
+  "artist": "The Chainsmokers & GRACEY",
+  "album": "Summertime Friends",
+  "year": "2023",
+  "duration": 171
+ },
+ {
+  "title": "See You Again",
+  "artist": "The Chainsmokers, ILLENIUM & Carlie Hanson",
+  "album": "Summertime Friends",
+  "year": "2023",
+  "duration": 163
+ },
+ {
+  "title": "Jungle",
+  "artist": "Alok, The Chainsmokers & Mae Stephens",
+  "album": "Summertime Friends",
+  "year": "2023",
+  "duration": 176
+ },
+ {
+  "title": "Self Destruction Mode",
+  "artist": "The Chainsmokers & bludnymph",
+  "album": "Summertime Friends",
+  "year": "2023",
+  "duration": 148
+ },
+ {
+  "title": "Up & Down",
+  "artist": "The Chainsmokers & 347aidan",
+  "album": "Summertime Friends",
+  "year": "2023",
+  "duration": 155
+ },
+ {
+  "title": "My Bad",
+  "artist": "The Chainsmokers & Shenseea",
+  "album": "Summertime Friends",
+  "year": "2023",
+  "duration": 147
+ },
+ {
+  "title": "Celular",
+  "artist": "Nicky Jam, Maluma & The Chainsmokers",
+  "album": "Summertime Friends",
+  "year": "2023",
+  "duration": 176
+ },
+ {
+  "title": "Breathe",
+  "artist": "The Chainsmokers",
+  "album": "Breathe",
+  "year": "2025",
+  "duration": 77
+ },
+ {
+  "title": "Smooth",
+  "artist": "The Chainsmokers",
+  "album": "Breathe",
+  "year": "2025",
+  "duration": 173
+ },
+ {
+  "title": "Air",
+  "artist": "The Chainsmokers & Absolutely",
+  "album": "Breathe",
+  "year": "2025",
+  "duration": 169
+ },
+ {
+  "title": "White Wine & Adderall",
+  "artist": "The Chainsmokers & Beau Nox",
+  "album": "Breathe",
+  "year": "2025",
+  "duration": 178
+ },
+ {
+  "title": "Helium",
+  "artist": "The Chainsmokers & Anna Sofia",
+  "album": "Breathe",
+  "year": "2025",
+  "duration": 139
+ },
+ {
+  "title": "Spaces",
+  "artist": "BUNT., The Chainsmokers & Izzy Bizu",
+  "album": "Breathe",
+  "year": "2025",
+  "duration": 180
+ },
+ {
+  "title": "Veins",
+  "artist": "The Chainsmokers & Daya",
+  "album": "Breathe",
+  "year": "2025",
+  "duration": 214
+ },
+ {
+  "title": "The Cure",
+  "artist": "The Chainsmokers",
+  "album": "Breathe",
+  "year": "2025",
+  "duration": 218
+ },
+ {
+  "title": "No Shade at Pitti",
+  "artist": "The Chainsmokers",
+  "album": "No Hard Feelings",
+  "year": "2024",
+  "duration": 214
+ },
+ {
+  "title": "Addicted",
+  "artist": "ZERB, The Chainsmokers & Ink",
+  "album": "No Hard Feelings",
+  "year": "2024",
+  "duration": 152
+ },
+ {
+  "title": "Friday",
+  "artist": "The Chainsmokers & Fridayy",
+  "album": "No Hard Feelings",
+  "year": "2024",
+  "duration": 209
+ },
+ {
+  "title": "Bad Advice",
+  "artist": "The Chainsmokers & ELIO",
+  "album": "No Hard Feelings",
+  "year": "2024",
+  "duration": 193
+ },
+ {
+  "title": "Tennis Court",
+  "artist": "The Chainsmokers",
+  "album": "No Hard Feelings",
+  "year": "2024",
+  "duration": 189
+ },
+ {
+  "title": "Green Lights (demo)",
+  "artist": "The Chainsmokers",
+  "album": "No Hard Feelings",
+  "year": "2024",
+  "duration": 123
+ },
+ {
+  "title": "Setting Fires",
+  "artist": "The Chainsmokers & XYL\u00d8",
+  "album": "Collage",
+  "year": "2016",
+  "duration": 247
+ },
+ {
+  "title": "All We Know (feat. Phoebe Ryan)",
+  "artist": "The Chainsmokers",
+  "album": "Collage",
+  "year": "2016",
+  "duration": 194
+ },
+ {
+  "title": "Closer (feat. Halsey)",
+  "artist": "The Chainsmokers",
+  "album": "Collage",
+  "year": "2016",
+  "duration": 246
+ },
+ {
+  "title": "Inside Out (feat. Charlee)",
+  "artist": "The Chainsmokers",
+  "album": "Collage",
+  "year": "2016",
+  "duration": 234
+ },
+ {
+  "title": "Don't Let Me Down (feat. Daya)",
+  "artist": "The Chainsmokers",
+  "album": "Collage",
+  "year": "2016",
+  "duration": 209
+ },
+ {
+  "title": "Roses (feat. ROZES)",
+  "artist": "The Chainsmokers",
+  "album": "Bouquet",
+  "year": "2015",
+  "duration": 226
+ },
+ {
+  "title": "New York City",
+  "artist": "The Chainsmokers",
+  "album": "Bouquet",
+  "year": "2015",
+  "duration": 231
+ },
+ {
+  "title": "Until You Were Gone (feat. Emily Warren)",
+  "artist": "The Chainsmokers & Tritonal",
+  "album": "Bouquet",
+  "year": "2015",
+  "duration": 217
+ },
+ {
+  "title": "Waterbed (feat. Waterbed)",
+  "artist": "The Chainsmokers",
+  "album": "Bouquet",
+  "year": "2015",
+  "duration": 210
+ },
+ {
+  "title": "Good Intentions (feat. BullySongs)",
+  "artist": "The Chainsmokers",
+  "album": "Bouquet",
+  "year": "2015",
+  "duration": 207
+ },
+ {
+  "title": "Echo",
+  "artist": "The Chainsmokers & Oaks",
+  "album": "Love Is Kind",
+  "year": "2026",
+  "duration": 220
+ },
+ {
+  "title": "Already Know",
+  "artist": "The Chainsmokers & Oaks",
+  "album": "Love Is Kind",
+  "year": "2026",
+  "duration": 157
+ },
+ {
+  "title": "Five Past Three",
+  "artist": "The Chainsmokers & Oaks",
+  "album": "Love Is Kind",
+  "year": "2026",
+  "duration": 197
+ },
+ {
+  "title": "Love Is Kind",
+  "artist": "The Chainsmokers & Oaks",
+  "album": "Love Is Kind",
+  "year": "2026",
+  "duration": 247
+ },
+ {
+  "title": "Wild",
+  "artist": "The Chainsmokers & Oaks",
+  "album": "Love Is Kind",
+  "year": "2026",
+  "duration": 163
+ },
+ {
+  "title": "Take What You Need",
+  "artist": "The Chainsmokers",
+  "album": "Light Year",
+  "year": "2026",
+  "duration": 164
+ },
+ {
+  "title": "Baby",
+  "artist": "The Chainsmokers",
+  "album": "Light Year",
+  "year": "2026",
+  "duration": 229
+ },
+ {
+  "title": "The Middle",
+  "artist": "The Chainsmokers & Crankdat",
+  "album": "Light Year",
+  "year": "2026",
+  "duration": 187
+ },
+ {
+  "title": "I Will Wait For You",
+  "artist": "The Chainsmokers",
+  "album": "Light Year",
+  "year": "2026",
+  "duration": 214
+ },
+ {
+  "title": "The Rookie",
+  "artist": "The Chainsmokers",
+  "album": "The Rookie",
+  "year": "2013",
+  "duration": 263
+ },
+ {
+  "title": "#SELFIE",
+  "artist": "The Chainsmokers",
+  "album": "#SELFIE",
+  "year": "2014",
+  "duration": 184
+ },
+ {
+  "title": "Split (Only U)",
+  "artist": "Ti\u00ebsto & The Chainsmokers",
+  "album": "Split (Only U)",
+  "year": "2015",
+  "duration": 257
+ },
+ {
+  "title": "Don't Lie",
+  "artist": "The Chainsmokers & Kim Petras",
+  "album": "Don't Lie",
+  "year": "2024",
+  "duration": 148
+ },
+ {
+  "title": "Kanye (feat. sirenxx)",
+  "artist": "The Chainsmokers",
+  "album": "Kanye (feat. sirenxx)",
+  "year": "2014",
+  "duration": 230
+ },
+ {
+  "title": "Wish on an Eyelash, Pt. 2",
+  "artist": "Mallrat & The Chainsmokers",
+  "album": "Wish on an Eyelash, Pt. 2",
+  "year": "2022",
+  "duration": 190
+ },
+ {
+  "title": "Make Me Feel",
+  "artist": "The Chainsmokers & Cheyenne Giles",
+  "album": "Make Me Feel",
+  "year": "2023",
+  "duration": 155
+ },
+ {
+  "title": "ALL THE TIME",
+  "artist": "John Summit, The Chainsmokers & Ilsey",
+  "album": "ALL THE TIME",
+  "year": "2026",
+  "duration": 180
+ },
+ {
+  "title": "fault in the stars",
+  "artist": "Powfu & The Chainsmokers",
+  "album": "fault in the stars",
+  "year": "2023",
+  "duration": 190
+ },
+ {
+  "title": "Erase (feat. Priyanka Chopra)",
+  "artist": "The Chainsmokers",
+  "album": "Erase (feat. Priyanka Chopra)",
+  "year": "2012",
+  "duration": 204
+ },
+ {
+  "title": "Inundauswendig",
+  "artist": "makko & The Chainsmokers",
+  "album": "Inundauswendig",
+  "year": "2026",
+  "duration": 162
+ }
+]
