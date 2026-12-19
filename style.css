@@ -126,6 +126,19 @@ body.unsure .lyrics li.cur { opacity: .7; }
 #offsetLbl { min-width: 70px; font-size: 13px; color: var(--dim); font-variant-numeric: tabular-nums; }
 .tip { margin: 8px 0 0; font-size: 12px; color: var(--faint); }
 
+/* ---------- sync / scroll mode ---------- */
+.seg { display: flex; width: fit-content; margin: 0 auto 8px; background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 3px; }
+.seg button { height: 34px; padding: 0 20px; border-radius: 99px; font-weight: 700; font-size: 14px; color: var(--dim); transition: background .2s, color .2s; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: #120c1f; }
+body.scrollmode .lyrics-wrap { overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+  -webkit-mask-image: linear-gradient(transparent, #000 6%, #000 92%, transparent); mask-image: linear-gradient(transparent, #000 6%, #000 92%, transparent); }
+body.scrollmode .lyrics { position: relative; transform: none !important; transition: none; padding-top: 16px; padding-bottom: 45vh; }
+body.scrollmode .lyrics li { font-size: clamp(22px, 6.2vw, 28px); padding: 8px 0; color: rgba(246, 243, 255, .8); filter: none; transform: none; }
+body.scrollmode .lyrics li.gap { font-size: 18px; color: var(--dim); }
+body.scrollmode .lyrics li.cur { transform: none; }
+.now-pill { position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(var(--safe-b) + 172px); z-index: 5; padding: 10px 18px; white-space: nowrap; border-radius: 99px;
+  background: linear-gradient(140deg, var(--a1), var(--a2)); font-weight: 700; font-size: 14px; box-shadow: 0 8px 24px rgba(0, 0, 0, .4); }
+
 /* ---------- sheet ---------- */
 .sheet { position: fixed; inset: 0; z-index: 10; background: rgba(0, 0, 0, .5); opacity: 0; pointer-events: none; transition: opacity .25s; }
 .sheet.open { opacity: 1; pointer-events: auto; }
@@ -146,9 +159,38 @@ body.unsure .lyrics li.cur { opacity: .7; }
 .tag.on { background: rgba(52, 211, 153, .15); color: var(--ok); }
 .song-list .sec { padding: 14px 18px 6px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 700; border: 0; }
 
-.toast { position: fixed; left: 50%; bottom: calc(var(--safe-b) + 90px); transform: translate(-50%, 20px); z-index: 20; background: rgba(30, 24, 45, .95); border: 1px solid var(--line);
+.toast { position: fixed; left: 50%; bottom: calc(var(--safe-b) + 200px); transform: translate(-50%, 20px); z-index: 20; background: rgba(30, 24, 45, .95); border: 1px solid var(--line);
   padding: 10px 16px; border-radius: 14px; font-size: 14px; font-weight: 600; opacity: 0; transition: opacity .25s, transform .25s; pointer-events: none; max-width: 86vw; text-align: center; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
 @media (min-width: 700px) { .screen { max-width: 520px; margin: 0 auto; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- landscape phone: lyrics take the wide left side, controls stack on the right ---------- */
+@media (orientation: landscape) and (max-height: 520px) {
+  .screen { max-width: none; margin: 0; }
+  #live {
+    display: none; grid-template-columns: 1fr 210px; grid-template-rows: auto auto 1fr; column-gap: 12px;
+    padding: calc(var(--safe-t) + 8px) max(var(--safe-r, 0px), env(safe-area-inset-right, 0px), 12px) calc(var(--safe-b) + 8px) max(env(safe-area-inset-left, 0px), 12px);
+  }
+  #live.active { display: grid; }
+  .live-head { grid-column: 1 / -1; grid-row: 1; padding: 0; }
+  .icon-btn { width: 38px; height: 38px; }
+  .now-title { font-size: 15px; } .now-artist { font-size: 12px; margin-top: 0; }
+  .status-row { grid-column: 2; grid-row: 2; margin: 10px 0 0; flex-wrap: wrap; }
+  .waiting, .lyrics-wrap { grid-column: 1; grid-row: 2 / 4; min-height: 0; }
+  .waiting p { font-size: 20px; margin-top: 10px; } .pulse { height: 44px; }
+  .lyrics { padding: 0 8px; }
+  .lyrics li { font-size: clamp(22px, 3.6vw, 32px); padding: 6px 0; }
+  body.scrollmode .lyrics li { font-size: clamp(19px, 3vw, 26px); }
+  body.scrollmode .lyrics { padding-bottom: 60vh; }
+  .live-foot { grid-column: 2; grid-row: 3; align-self: end; padding: 0; }
+  .seg { width: 100%; } .seg button { flex: 1; padding: 0; }
+  .nudge { width: 100%; justify-content: space-between; }
+  .nudge-btn { min-width: 56px; }
+  .tip { font-size: 11px; }
+  .now-pill { left: auto; right: calc(210px + 24px); transform: none; bottom: calc(var(--safe-b) + 16px); }
+  .toast { bottom: calc(var(--safe-b) + 16px); left: 40%; }
+  #home { align-items: center; }
+  #home > *:not(.start) { width: 100%; max-width: 520px; }
+}

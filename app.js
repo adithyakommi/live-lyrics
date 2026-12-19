@@ -213,16 +213,35 @@ function renderSong(song) {
   const lyr = app.lyrics.get(song.uid);
   $('nowTitle').textContent = song.title;
   $('nowArtist').textContent = song.artist;
-  const ol = $('lyrics'); ol.innerHTML = ''; ol.style.transform = 'translateY(0)';
+  const ol = $('lyrics'); ol.innerHTML = ''; ol.style.transform = 'translateY(0)'; $('lyricsWrap').scrollTop = 0;
   const lines = lyr?.lines?.length ? lyr.lines : [{ t: 0, text: lyr?.instrumental || song.instrumental ? '♪ Instrumental' : app.lyrics.has(song.uid) ? 'No lyrics found for this one' : 'Lyrics not downloaded yet' }];
   app.lines = lines; app.cur = -1;
   lines.forEach((l, i) => {
     const li = document.createElement('li');
     li.textContent = l.gap ? '♪  ♪  ♪' : l.text; if (l.gap) li.className = 'gap';
-    li.onclick = () => { const t = performance.now() / 1000; app.tracker.force(song.uid, l.t + 0.1 - offsetOf(song), t, song.dbId == null); toast('Synced to this line'); };
+    li.onclick = () => {
+      const t = performance.now() / 1000; app.tracker.force(song.uid, l.t + 0.1 - offsetOf(song), t, song.dbId == null);
+      if (app.mode === 'scroll') { setMode('sync'); toast('Synced to this line, following again'); } else toast('Synced to this line');
+    };
     ol.appendChild(li);
   });
   updateOffsetLabel();
+}
+
+// ---- Sync (lyrics follow the song) vs Scroll (read freely, current line still highlighted)
+app.mode = localStorage.getItem(LS + 'mode') === 'scroll' ? 'scroll' : 'sync';
+function scrollToCurrent(smooth) {
+  const w = $('lyricsWrap'), el = $('lyrics').children[Math.max(0, app.cur)];
+  if (el) w.scrollTo({ top: Math.max(0, el.offsetTop - w.clientHeight * 0.35), behavior: smooth ? 'smooth' : 'auto' });
+}
+function setMode(m) {
+  app.mode = m; localStorage.setItem(LS + 'mode', m);
+  document.body.classList.toggle('scrollmode', m === 'scroll');
+  $('modeSync').setAttribute('aria-pressed', m === 'sync'); $('modeScroll').setAttribute('aria-pressed', m === 'scroll');
+  $('tip').textContent = m === 'scroll' ? 'Scroll freely. Tap a line to sync from there.' : 'Tap any line to jump the lyrics there';
+  $('nowBtn').classList.add('hidden');
+  if (m === 'scroll') scrollToCurrent(false);
+  else { $('lyricsWrap').scrollTop = 0; app.cur = -2; }   // forces re-centring on the next frame
 }
 
 const offsetOf = s => +(localStorage.getItem(LS + 'off:' + s.uid) || 0);
@@ -278,13 +297,19 @@ function drawLyrics(pos) {
       items[i].classList.toggle('near', i !== idx && i >= idx - 1 && i <= idx + 2);
     }
     const target = items[Math.max(0, idx)];
-    if (target) {
+    if (target && app.mode !== 'scroll') {
       const wrapH = $('lyricsWrap').clientHeight;
       const y = target.offsetTop + target.offsetHeight / 2 - wrapH * 0.4;
       $('lyrics').style.transform = `translateY(${-Math.max(0, y)}px)`;
     }
   }
   const cur = items[idx];
+  if (app.mode === 'scroll') {
+    // offer a way back when the line being sung is scrolled out of view
+    const w = $('lyricsWrap'), el = items[Math.max(0, idx)];
+    const off = el && (el.offsetTop + el.offsetHeight < w.scrollTop || el.offsetTop > w.scrollTop + w.clientHeight);
+    $('nowBtn').classList.toggle('hidden', !off);
+  }
   if (cur && !lines[idx].gap) {
     const next = lines[idx + 1]?.t ?? lines[idx].t + 4;
     const span = Math.min(Math.max(next - lines[idx].t, 0.5) * 0.85, 6);
@@ -340,6 +365,17 @@ async function init() {
   $('stopBtn').onclick = () => { stopAudio(); app.tracker.reset(); app.lastSong = null; show('home'); wakeLock?.release?.(); refreshChecklist(); };
   $('earlier').onclick = () => nudge(-0.5);
   $('later').onclick = () => nudge(0.5);
+  $('modeSync').onclick = () => setMode('sync');
+  $('modeScroll').onclick = () => setMode('scroll');
+  $('nowBtn').onclick = () => scrollToCurrent(true);
+  // swiping the lyrics while they follow the song switches to Scroll, like Apple Music
+  let y0 = null;
+  $('lyricsWrap').addEventListener('touchstart', e => { y0 = e.touches[0].clientY; }, { passive: true });
+  $('lyricsWrap').addEventListener('touchmove', e => {
+    if (app.mode === 'sync' && y0 != null && Math.abs(e.touches[0].clientY - y0) > 14) { y0 = null; setMode('scroll'); toast('Scroll mode: tap a line to sync again'); }
+  }, { passive: true });
+  $('lyricsWrap').addEventListener('wheel', () => { if (app.mode === 'sync') setMode('scroll'); }, { passive: true });
+  setMode(app.mode);
   $('testBtn').onclick = () => $('testFile').click();
   $('testFile').onchange = async e => { const f = e.target.files[0]; if (f) goLive(await f.arrayBuffer()); e.target.value = ''; };
   document.addEventListener('visibilitychange', () => { if (!document.hidden && app.audio) { app.audio.ctx.resume(); keepAwake(); } });

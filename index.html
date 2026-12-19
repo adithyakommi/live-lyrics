@@ -79,13 +79,19 @@
     <ol id="lyrics" class="lyrics"></ol>
   </div>
 
+  <button id="nowBtn" class="now-pill hidden">↓ Current line</button>
+
   <footer class="live-foot">
+    <div class="seg" role="group" aria-label="Lyrics mode">
+      <button id="modeSync" aria-pressed="true">Sync</button>
+      <button id="modeScroll" aria-pressed="false">Scroll</button>
+    </div>
     <div class="nudge">
       <button id="earlier" class="nudge-btn" aria-label="Lyrics earlier">−½s</button>
       <span id="offsetLbl">timing</span>
       <button id="later" class="nudge-btn" aria-label="Lyrics later">+½s</button>
     </div>
-    <p class="tip">Tap any line to jump the lyrics there</p>
+    <p class="tip" id="tip">Tap any line to jump the lyrics there</p>
   </footer>
 </main>
 
