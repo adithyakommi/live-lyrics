@@ -13,7 +13,7 @@ async function loadData() {
     fetch('data/catalog.json').then(r => r.json()),
     fetch('data/index.json').then(r => (r.ok ? r.json() : { songs: [] })).catch(() => ({ songs: [] })),
   ]);
-  const songs = catalog.map(c => ({ uid: 10000 + c.id, dbId: null, title: c.title, artist: c.artist, album: c.album, year: c.year, duration: c.duration, lrclibId: c.lrclibId, hasLyrics: c.lyrics === 'synced', instrumental: c.lyrics === 'instrumental', chainsmokers: true }));
+  const songs = catalog.map(c => ({ uid: 10000 + c.id, dbId: null, title: c.title, artist: c.artist, album: c.album, year: c.year, duration: c.duration, lrclibId: c.lrclibId, hasLyrics: c.lyrics === 'synced', instrumental: c.lyrics === 'instrumental', chainsmokers: !c.other, primary: !!c.primary }));
   index.songs.forEach((s, dbId) => {
     let song = s.catalogId != null ? songs[s.catalogId] : null;
     if (!song) { song = { uid: 20000 + dbId, title: s.title, artist: s.artist, duration: s.duration, lrclibId: s.lrclibId, hasLyrics: true, chainsmokers: false }; songs.push(song); }
@@ -96,9 +96,9 @@ async function downloadAll() {
 function setCheck(id, ok, text) { const el = $(id); el.classList.toggle('ok', ok === true); el.classList.toggle('warn', ok === 'warn'); el.querySelector('span').textContent = text; }
 
 async function refreshChecklist() {
-  const cs = app.songs.filter(s => s.chainsmokers), csDb = cs.filter(s => s.dbId != null).length, extra = app.dbCount - csDb;
-  if (!app.dbCount) setCheck('ckSongs', 'warn', 'No song audio added yet: lyrics only, pick songs by hand');
-  else setCheck('ckSongs', csDb >= cs.length * 0.8 ? true : 'warn', `${csDb} of ${cs.length} Chainsmokers songs${extra ? ` + ${extra} others` : ''}`);
+  const pr = app.songs.filter(s => s.primary), prDb = pr.filter(s => s.dbId != null).length, rest = app.dbCount - prDb;
+  if (!app.dbCount) setCheck('ckSongs', 'warn', `No song audio added yet: pick songs by hand (${pr.length} tour songs listed first)`);
+  else setCheck('ckSongs', prDb === pr.length ? true : 'warn', `${prDb} of ${pr.length} songs played on this tour${rest ? ` + ${rest} more` : ''}`);
   const want = app.songs.filter(s => s.hasLyrics || s.lrclibId);
   const have = want.filter(s => app.lyrics.get(s.uid)?.lines?.length).length;
   const missing = want.filter(s => !app.lyrics.has(s.uid)).length;
@@ -299,7 +299,7 @@ function renderList(q) {
   const ul = $('songList'); ul.innerHTML = '';
   const n = q.trim().toLowerCase();
   const list = app.songs.filter(s => !n || s.title.toLowerCase().includes(n) || s.artist.toLowerCase().includes(n));
-  const groups = [['The Chainsmokers', list.filter(s => s.chainsmokers)], ['Other songs', list.filter(s => !s.chainsmokers)]];
+  const groups = [['Played on this tour', list.filter(s => s.primary)], ['More Chainsmokers', list.filter(s => s.chainsmokers && !s.primary)], ['Other songs', list.filter(s => !s.chainsmokers && !s.primary)]];
   for (const [name, items] of groups) {
     if (!items.length) continue;
     const h = document.createElement('li'); h.className = 'sec'; h.textContent = `${name} · ${items.length}`; ul.appendChild(h);
