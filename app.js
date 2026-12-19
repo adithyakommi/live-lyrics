@@ -18,6 +18,9 @@ async function loadData() {
     let song = s.catalogId != null ? songs[s.catalogId] : null;
     if (!song) { song = { uid: 20000 + dbId, title: s.title, artist: s.artist, duration: s.duration, lrclibId: s.lrclibId, hasLyrics: true, chainsmokers: false }; songs.push(song); }
     song.dbId = dbId; song.uid = dbId; song.audioDuration = s.duration;
+    // lyrics version + timing map measured against this exact recording (tools/align-lyrics.mjs)
+    if (s.lrclibId) song.lrclibId = s.lrclibId;
+    if (s.lyricsMap?.length) song.lyricsMap = s.lyricsMap;
     app.byDb.set(dbId, song);
   });
   app.songs = songs; app.dbCount = index.songs.length; app.built = index.built; app.fp = index.fp;
@@ -220,7 +223,7 @@ function renderSong(song) {
     const li = document.createElement('li');
     li.textContent = l.gap ? '♪  ♪  ♪' : l.text; if (l.gap) li.className = 'gap';
     li.onclick = () => {
-      const t = performance.now() / 1000; app.tracker.force(song.uid, l.t + 0.1 - offsetOf(song), t, song.dbId == null);
+      const t = performance.now() / 1000; app.tracker.force(song.uid, toAudio(song, l.t + 0.1 - offsetOf(song)), t, song.dbId == null);
       if (app.mode === 'scroll') { setMode('sync'); toast('Synced to this line, following again'); } else toast('Synced to this line');
     };
     ol.appendChild(li);
@@ -244,6 +247,13 @@ function setMode(m) {
   else { $('lyricsWrap').scrollTop = 0; app.cur = -2; }   // forces re-centring on the next frame
 }
 
+// recording time <-> lyrics time. lyricsMap = [[audioTime, shift], ...]: from audioTime on, lyrics run shift s behind
+function toLyric(s, p) { const m = s.lyricsMap; if (!m) return p; let off = m[0][1]; for (const [at, o] of m) if (p >= at) off = o; return p - off; }
+function toAudio(s, t) {
+  const m = s.lyricsMap; if (!m) return t;
+  for (let k = m.length - 1; k >= 0; k--) { const a = t + m[k][1]; if (a >= m[k][0] && (k === m.length - 1 || a < m[k + 1][0])) return a; }
+  return t + m[0][1];
+}
 const offsetOf = s => +(localStorage.getItem(LS + 'off:' + s.uid) || 0);
 function nudge(d) {
   const s = app.shown; if (!s) return;
@@ -279,7 +289,7 @@ function loop() {
     } else {
       if (app.shown !== song || (app.lyrics.get(song.uid) && app.lines?.length === 1 && app.lyrics.get(song.uid).lines.length > 1)) renderSong(song);
       app.lastSong = song;
-      drawLyrics(st.position + offsetOf(song) + LEAD);
+      drawLyrics(toLyric(song, st.position) + offsetOf(song) + LEAD);
     }
     raf = requestAnimationFrame(tick);
   };

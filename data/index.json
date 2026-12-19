@@ -1,0 +1,279 @@
+{
+ "built": "2026-12-19T22:16:38.724Z",
+ "fp": "fp-20261219221638.bin",
+ "songs": [
+  {
+   "catalogId": 96,
+   "title": "ALL THE TIME",
+   "artist": "John Summit, The Chainsmokers & Ilsey",
+   "duration": 180,
+   "lrclibId": 32988398,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 103,
+   "title": "Runaway",
+   "artist": "Kanye West",
+   "duration": 278,
+   "lrclibId": 6588536,
+   "lyricsMap": [
+    [
+     0,
+     17.81
+    ]
+   ]
+  },
+  {
+   "catalogId": 102,
+   "title": "Die Young",
+   "artist": "Kesha",
+   "duration": 212,
+   "lrclibId": 5202027,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 104,
+   "title": "The Climb",
+   "artist": "Miley Cyrus",
+   "duration": 228,
+   "lrclibId": 5260579,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 101,
+   "title": "Cheerleader",
+   "artist": "OMI",
+   "duration": 189,
+   "lrclibId": 3510745,
+   "lyricsMap": [
+    [
+     0,
+     9.55
+    ]
+   ]
+  },
+  {
+   "catalogId": 90,
+   "title": "#SELFIE",
+   "artist": "The Chainsmokers",
+   "duration": 224,
+   "lrclibId": 8295297,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 71,
+   "title": "All We Know",
+   "artist": "The Chainsmokers",
+   "duration": 216,
+   "lrclibId": 18620717,
+   "lyricsMap": [
+    [
+     0,
+     22.99
+    ]
+   ]
+  },
+  {
+   "catalogId": 81,
+   "title": "Already Know",
+   "artist": "The Chainsmokers & Oaks",
+   "duration": 157,
+   "lrclibId": 33228987,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 72,
+   "title": "Closer",
+   "artist": "The Chainsmokers",
+   "duration": 247,
+   "lrclibId": 4251776,
+   "lyricsMap": [
+    [
+     0,
+     0.94
+    ]
+   ]
+  },
+  {
+   "catalogId": 74,
+   "title": "Don't Let Me Down",
+   "artist": "The Chainsmokers",
+   "duration": 218,
+   "lrclibId": 7834116,
+   "lyricsMap": [
+    [
+     0,
+     4.99
+    ]
+   ]
+  },
+  {
+   "catalogId": 80,
+   "title": "Echo",
+   "artist": "The Chainsmokers & Oaks",
+   "duration": 220,
+   "lrclibId": 32930286,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 82,
+   "title": "Five Past Three",
+   "artist": "The Chainsmokers & Oaks",
+   "duration": 198,
+   "lrclibId": 33565758,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 83,
+   "title": "Love Is Kind",
+   "artist": "The Chainsmokers & Oaks",
+   "duration": 248,
+   "lrclibId": 33558957,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 23,
+   "title": "Paris",
+   "artist": "The Chainsmokers",
+   "duration": 222,
+   "lrclibId": 4908443,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 75,
+   "title": "Roses",
+   "artist": "The Chainsmokers",
+   "duration": 240,
+   "lrclibId": 3002333,
+   "lyricsMap": [
+    [
+     0,
+     2.27
+    ]
+   ]
+  },
+  {
+   "catalogId": 33,
+   "title": "Sick Boy",
+   "artist": "The Chainsmokers",
+   "duration": 218,
+   "lrclibId": 252734,
+   "lyricsMap": [
+    [
+     0,
+     22.72
+    ]
+   ]
+  },
+  {
+   "catalogId": 20,
+   "title": "Something Just Like This",
+   "artist": "The Chainsmokers & Coldplay",
+   "duration": 247,
+   "lrclibId": 7882815,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 43,
+   "title": "Takeaway",
+   "artist": "The Chainsmokers & ILLENIUM",
+   "duration": 229,
+   "lrclibId": 31844738,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 84,
+   "title": "Wild",
+   "artist": "The Chainsmokers & Oaks",
+   "duration": 163,
+   "lrclibId": 42163147,
+   "lyricsMap": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "catalogId": 2,
+   "title": "iPad",
+   "artist": "The Chainsmokers",
+   "duration": 234,
+   "lrclibId": 7415536,
+   "lyricsMap": [
+    [
+     0,
+     22.05
+    ]
+   ]
+  },
+  {
+   "catalogId": 65,
+   "title": "Addicted",
+   "artist": "ZERB, The Chainsmokers & Ink",
+   "duration": 155,
+   "lrclibId": 7996392,
+   "lyricsMap": [
+    [
+     0,
+     0.43
+    ]
+   ]
+  }
+ ]
+}
