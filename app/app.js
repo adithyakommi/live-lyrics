@@ -26,6 +26,9 @@ async function loadData() {
   app.songs = songs; app.dbCount = index.songs.length; app.built = index.built; app.fp = index.fp;
   app.byUid = new Map(songs.map(s => [s.uid, s]));
   for (const s of songs) { const l = loadLyrics(s); if (l) app.lyrics.set(s.uid, l); }
+  // forget lyrics of songs no longer in the app
+  const keep = new Set(songs.map(lyricsKey));
+  for (const k of Object.keys(localStorage)) if (k.startsWith(LS + 'ly:') && !keep.has(k)) localStorage.removeItem(k);
   app.tracker = new Tracker(songs.reduce((d, s) => { d[s.uid] = s.audioDuration ?? s.duration; return d; }, []));
 }
 

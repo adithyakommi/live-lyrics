@@ -49,7 +49,8 @@ async function find(song) {
 }
 
 const out = [];
-for (const song of [...raw, ...extra]) {
+// the app only carries the setlist songs
+for (const song of [...raw, ...extra].filter(x => PRIMARY.includes(clean(x.title)))) {
   const hit = await find(song);
   out.push({
     id: out.length,
